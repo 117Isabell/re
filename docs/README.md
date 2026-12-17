@@ -6,6 +6,8 @@ docs it links), then make your choice and record a one-line justification in `CH
 - **[`TASK.md`](./TASK.md)** — the assignment: what to build, the feature/points breakdown, and penalties.
   Read this first.
 - **[`hooks.md`](./hooks.md)** — curated links to the official React hooks documentation.
+- **[`COMMITS.md`](./COMMITS.md)** — commit message requirements (Conventional Commits).
+- **[`PULL_REQUESTS.md`](./PULL_REQUESTS.md)** — PR requirements, review process and deadline penalties.
 
 ## Decision → reading map
 
